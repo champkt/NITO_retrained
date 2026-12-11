@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+# outputs and local weights
+predictions/
+runs/
+weights/
+examples/*.npz
+*.pt
+*.pth
+*.safetensors

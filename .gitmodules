@@ -1,0 +1,3 @@
+[submodule "third_party/NITO_Public"]
+	path = third_party/NITO_Public
+	url = https://github.com/ahnobari/NITO_Public.git
